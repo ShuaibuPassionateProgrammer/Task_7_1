@@ -1,0 +1,147 @@
+html {
+  --soft-orange: hsl(35, 77%, 62%);
+  --soft-red: hsl(5, 85%, 63%);
+
+  --off-white: hsl(36, 100%, 99%);
+  --grayish-blue: hsl(233, 8%, 79%);
+  --dark-grayish-blue: hsl(236, 13%, 42%);
+  --very-dark-blue: hsl(240, 100%, 5%);
+}
+body {
+  font-family: inter;
+}
+
+a.nav-link {
+  color: var(--grayish-blue);
+}
+header{
+    position: relative;
+
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  overflow: hidden !important;
+}
+.main-nav ul {
+  display: flex;
+  list-style: none;
+
+}
+.main-nav ul li a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: var(--grayish-blue);
+}
+
+.main-nav ul li a:hover{
+    color: var(--dark-grayish-blue);
+}
+
+.line{
+    width: 40px;
+    height: 3px;
+    background: var(--very-dark-blue);
+    margin: 7px;
+}
+.main-nav .toggler{
+    display: none;
+
+    cursor: pointer;
+}
+
+@media(max-width: 768px) {
+    .toggler{
+        display: block !important;
+        z-index: 1111;
+    }
+    
+    
+    .main-nav ul{
+        position: absolute;
+        flex-direction: column;
+
+        background: var(--off-white);
+        width: 70%;
+        top: 0%;
+        right: 0px;
+        height: 100vh;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        transform: translateX(120%);
+        transition: transform 0.3s ease-in-out;
+        z-index: 1110;
+        overflow: hidden;
+    }
+    .main-nav ul li a{
+        color: var(--very-dark-blue);
+    }
+    .open{
+        transform: translateX(0) !important;
+    }
+
+    .main-nav ul li{
+        padding: 15px 0;
+
+    }
+}
+
+
+
+
+
+
+.hahaha {
+  line-height: 1.5;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+
+.cta {
+  background: var(--soft-red);
+}
+.card .h1 {
+  color: var(--soft-orange);
+}
+.col h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+.card-body p {
+  color: var(--dark-grayish-blue);
+  line-height: 1.6;
+}
+.card {
+  background: var(--very-dark-blue);
+  padding: 15px;
+}
+.card-body {
+  color: var(--off-white);
+}
+
+.card .col {
+  padding: 5px;
+  margin-bottom: 15px;
+  color: var(--off-white);
+}
+.info {
+  padding: 15px;
+}
+.info .h1 {
+  font-weight: 700;
+  color: var(--soft-red) !important;
+}
+.info h4 {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.nav-item .nav-link {
+  font-size: 1.1rem;
+}
